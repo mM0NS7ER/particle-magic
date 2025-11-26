@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive 3D Particles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading">Loading AI Models...</div>
+    
+    <div id="ui-container">
+        <div class="panel">
+            <h2>Particle Control</h2>
+            
+            <div class="control-group">
+                <label>Shape</label>
+                <div class="btn-group">
+                    <button class="shape-btn active" data-shape="heart">Heart</button>
+                    <button class="shape-btn" data-shape="flower">Rose</button>
+                    <button class="shape-btn" data-shape="saturn">Saturn</button>
+                    <button class="shape-btn" data-shape="knot">Knot</button>
+                    <button class="shape-btn" data-shape="galaxy">Galaxy</button>
+                    <button class="shape-btn" data-shape="cube">Cube</button>
+                    <button class="shape-btn" data-shape="fireworks">Fireworks</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label>Color</label>
+                <input type="color" id="color-picker" value="#ff0055">
+            </div>
+
+            <div class="status">
+                <span id="hand-status">Waiting for hands...</span>
+            </div>
+        </div>
+        
+        <button id="fullscreen-btn">⛶</button>
+    </div>
+
+    <video id="input-video" style="position: absolute; opacity: 0; pointer-events: none;"></video>
+    <canvas id="output-canvas" style="display: none;"></canvas> <!-- For debug drawing if needed -->
+    
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
